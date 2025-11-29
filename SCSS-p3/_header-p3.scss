@@ -1,0 +1,45 @@
+@mixin font($el1,$el2,$el3,$el4,$el5){
+    font-family: $el1;
+    font-weight: $el2;
+    font-style: $el3;
+    font-size:$el4 ;
+    color: $el5;
+    line-height: 100%;
+}
+
+header{
+    .header-wrap{
+        justify-content: center;
+        .header-link{
+            @include font("Inter",700,bold ,16px,#121212C7);
+        }
+
+        .header-links{
+            @include font("Inter",700,bold ,16px,#121212);
+        }
+
+        .header-linkses{
+            @include font("Inter",700,bold ,16px,#121212C7);
+        }
+
+        .header-items{
+            margin: 41px 30px 38px 0;
+        }
+
+        .logo{
+            h1{
+                @include font("Kiwi Mar",400,Regular ,36px,#121212);
+                margin-top: 24px;
+                margin-left: 434px;
+                margin-right: 424px;
+            }
+        }
+
+        .social{
+            img{
+                margin-left: 20px;
+            }
+            margin-top: 35px;
+        }
+    }
+}

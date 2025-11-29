@@ -1,0 +1,45 @@
+@mixin font($el1,$el2,$el3,$el4){
+    font-weight: $el1;
+    font-style: $el2;
+    font-size:$el3 ;
+    color: $el4;
+    line-height: 100%;
+    font-family: "Inter", sans-serif;
+}
+
+.sec1-wrap{
+    flex-direction: column;
+    text-align: center;
+    .head{
+        height: 50px;
+        background-color: black;
+
+        p{
+          @include font(700,Bold ,16px,white,);
+          margin-right: 40px;
+          margin-top: 16px;
+        }
+
+        .text{
+            margin-left: 150px;
+        }
+    }
+
+    .main{
+        background-image: url(/images/Rectangle\ 31\ \(5\).png);
+        height: 850px;
+
+        h2{
+            @include font(700,Bold ,48px,white,);
+            margin-top: 623px
+        }
+
+        h4{
+            @include font(700,Bold ,24px,white,);
+            border-bottom: 1px solid white;
+            width: 150px;
+            margin-left: 650px;
+            margin-top: 56px;
+        }
+    }
+}

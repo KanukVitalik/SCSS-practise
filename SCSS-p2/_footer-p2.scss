@@ -1,0 +1,44 @@
+@mixin font($el1,$el2,$el3,$el4,$el5){
+    font-weight: $el1;
+    font-style: $el2;
+    font-size:$el3 ;
+    color: $el4;
+    font-family: $el5;
+    line-height: 100%;
+}
+
+footer{
+    width: 1600px;
+    margin-top: 79px;
+    height: 249px;
+    background-color: #DED9D9;
+    .footer-logo{
+        h1{
+            @include font(400,Regular ,36px,#121212,"Kiwi Mar");
+            margin-top: 99px;
+            margin-left: 150px;
+            margin-right: 97px;
+        }
+    }
+
+    .box{
+        margin-top: 35px;
+        margin-right: 97px;
+        h4{
+            @include font(700,Bold ,20px,#121212,"Inter");
+        }
+
+        p{
+            @include font(400,Regular ,16px,#736A6A,"Inter");
+            margin-top: 10px;
+        }
+    }
+
+    .social{
+        margin-top: 35px;
+        h4{
+            @include font(700,Bold ,20px,#121212,"Inter");
+            margin-bottom: 20px;
+        }
+    }
+}

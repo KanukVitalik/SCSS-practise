@@ -1,0 +1,16 @@
+@mixin font($el1,$el2,$el3,$el4,$el5){
+    font-weight: $el1;
+    font-style: $el2;
+    font-size:$el3 ;
+    color: $el4;
+    font-family: $el5;
+    line-height: 100%;
+}
+
+.main{
+    .catalog{
+        p{
+            @include font(400,Regular ,12px,#A9A0A0,"inter");
+        }
+    }
+}
